@@ -1,9 +1,11 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 import api from '../api'
 
 export default function Login() {
   const navigate = useNavigate()
+  const { t } = useTranslation()
   const [form, setForm] = useState({ email: '', password: '' })
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
@@ -18,7 +20,7 @@ export default function Login() {
       localStorage.setItem('username', res.data.username)
       navigate('/')
     } catch (e) {
-      setError(e.response?.data?.detail || 'Login failed')
+      setError(e.response?.data?.detail || t('auth.login.error'))
     } finally {
       setLoading(false)
     }
@@ -27,23 +29,23 @@ export default function Login() {
   return (
     <div className="auth-page">
       <div className="auth-box">
-        <h2>Welcome back</h2>
+        <h2>{t('auth.login.title')}</h2>
         <form onSubmit={handleSubmit}>
           <div className="form-group">
-            <label>Email</label>
+            <label>{t('auth.login.email')}</label>
             <input type="email" value={form.email} onChange={e => setForm({...form, email: e.target.value})} required />
           </div>
           <div className="form-group">
-            <label>Password</label>
+            <label>{t('auth.login.password')}</label>
             <input type="password" value={form.password} onChange={e => setForm({...form, password: e.target.value})} required />
           </div>
           {error && <p className="error-msg">{error}</p>}
           <button type="submit" className="btn btn-primary" style={{width:'100%'}} disabled={loading}>
-            {loading ? 'Logging in...' : 'Login'}
+            {loading ? t('auth.login.submitting') : t('auth.login.submit')}
           </button>
         </form>
         <div className="link-row">
-          No account? <Link to="/register">Register</Link>
+          {t('auth.login.noAccount')} <Link to="/register">{t('auth.login.register')}</Link>
         </div>
       </div>
     </div>

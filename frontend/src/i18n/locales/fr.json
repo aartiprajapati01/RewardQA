@@ -1,0 +1,134 @@
+{
+  "nav": {
+    "brand": "RewardQA",
+    "questions": "Questions",
+    "ask": "Poser",
+    "transfer": "Transférer",
+    "profile": "Profil",
+    "logout": "Déconnexion",
+    "points": "{{count}} pts"
+  },
+  "auth": {
+    "login": {
+      "title": "Bon retour",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "submit": "Se connecter",
+      "submitting": "Connexion...",
+      "noAccount": "Pas de compte ?",
+      "register": "S'inscrire",
+      "error": "Échec de la connexion"
+    },
+    "register": {
+      "title": "Créer un compte",
+      "username": "Nom d'utilisateur",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "mobile": "Numéro de mobile",
+      "mobilePlaceholder": "ex. +919876543210",
+      "submit": "S'inscrire",
+      "submitting": "Création...",
+      "hasAccount": "Vous avez déjà un compte ?",
+      "login": "Se connecter",
+      "error": "Échec de l'inscription"
+    }
+  },
+  "dashboard": {
+    "title": "Toutes les questions",
+    "askButton": "+ Poser une question",
+    "questionCount": "{{count}} questions",
+    "loading": "Chargement...",
+    "askedBy": "Posé par",
+    "noQuestions": "Pas encore de questions. Soyez le premier à poser !"
+  },
+  "askQuestion": {
+    "title": "Poser une question",
+    "titleLabel": "Titre",
+    "titlePlaceholder": "Quelle est votre question ?",
+    "bodyLabel": "Description",
+    "bodyPlaceholder": "Décrivez votre question en détail...",
+    "tagsLabel": "Tags (séparés par des virgules)",
+    "tagsPlaceholder": "ex. javascript, react, python",
+    "submit": "Publier la question",
+    "submitting": "Publication...",
+    "error": "Échec de la publication de la question"
+  },
+  "questionDetail": {
+    "loading": "Chargement...",
+    "askedBy": "Posé par",
+    "topAnswer": "⭐ Meilleure réponse",
+    "yourAnswer": "Votre réponse",
+    "answerPlaceholder": "Écrivez votre réponse ici...",
+    "submitAnswer": "Publier la réponse (+5 pts)",
+    "submittingAnswer": "Publication...",
+    "deleteAnswer": "Supprimer",
+    "deleteConfirm": "Supprimer cette réponse ? Des points seront déduits.",
+    "pointsHint": "+5 points pour répondre · +5 bonus pour 5 votes positifs",
+    "error": "Échec de la publication de la réponse",
+    "answersCount_one": "{{count}} Réponse",
+    "answersCount_other": "{{count}} Réponses"
+  },
+  "profile": {
+    "loading": "Chargement...",
+    "notFound": "Utilisateur introuvable",
+    "totalPoints": "Points totaux",
+    "rewardPoints": "⭐ Points de récompense",
+    "pointsRule1": "+5 pts par réponse · +5 pts bonus à 5 votes positifs",
+    "pointsRule2": "-1 pt par vote négatif · Points perdus lors de la suppression",
+    "transferButton": "Transférer des points",
+    "transferLocked": "🔒 Vous avez besoin de plus de 10 points pour transférer. Continuez à répondre !",
+    "canTransfer": "Cet utilisateur peut transférer des points (a >10 pts)"
+  },
+  "transfer": {
+    "title": "Transférer des points",
+    "balanceLabel": "Votre solde",
+    "pointsLabel": "⭐ Points",
+    "notEnough": "Vous avez besoin de plus de 10 points pour transférer. Gagnez-en plus en répondant !",
+    "searchTitle": "Chercher un destinataire",
+    "searchPlaceholder": "Rechercher par nom d'utilisateur...",
+    "searchButton": "Rechercher",
+    "transferTo": "Transférer à",
+    "amountLabel": "Montant (vous avez {{count}} pts)",
+    "amountPlaceholder": "Max {{max}} points",
+    "keepNote": "Vous devez conserver au moins 10 points après le transfert.",
+    "submitTransfer": "Transférer {{count}} points",
+    "submitting": "Transfert...",
+    "success": "Vous avez transféré avec succès {{amount}} points à {{username}} !",
+    "lockedTitle": "La fonction de transfert se déverrouille lorsque vous avez plus de 10 points.",
+    "earnMore": "Répondez aux questions pour gagner des points !",
+    "noRecipient": "Sélectionnez d'abord un destinataire",
+    "needMorePoints": "Vous avez besoin de plus de 10 points pour transférer",
+    "searchFailed": "Recherche échouée",
+    "failed": "Transfert échoué"
+  },
+  "language": {
+    "switcherLabel": "Langue",
+    "otp": {
+      "title": "Vérifier pour changer de langue",
+      "descriptionEmail": "Un OTP sera envoyé à votre adresse e-mail enregistrée pour passer à {{language}}.",
+      "descriptionMobile": "Un OTP sera envoyé à votre numéro de mobile enregistré pour passer à {{language}}.",
+      "sendOtp": "Envoyer OTP",
+      "sending": "Envoi...",
+      "otpLabel": "Entrer l'OTP",
+      "otpPlaceholder": "Code à 6 chiffres",
+      "verify": "Vérifier et changer",
+      "verifying": "Vérification...",
+      "cancel": "Annuler",
+      "successMessage": "Langue changée en {{language}} !",
+      "errorSend": "Échec de l'envoi de l'OTP. Veuillez réessayer.",
+      "errorVerify": "OTP invalide ou expiré.",
+      "devMode": "OTP mode dev : {{code}}",
+      "expiry": "L'OTP expire dans 5 minutes",
+      "resend": "Renvoyer l'OTP",
+      "alreadySelected": "Déjà sélectionné"
+    },
+    "names": {
+      "en": "English",
+      "es": "Español",
+      "hi": "हिन्दी",
+      "pt": "Português",
+      "zh": "中文",
+      "fr": "Français"
+    }
+  }
+}

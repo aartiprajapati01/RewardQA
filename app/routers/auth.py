@@ -19,10 +19,12 @@ async def register(data: UserRegister):
         "email": data.email,
         "password": hash_password(data.password),
         "points": 0,
+        "mobile_number": data.mobile_number,
+        "preferred_language": "en",
     }
     result = await db["users"].insert_one(user)
     token = create_access_token({"sub": str(result.inserted_id)})
-    return {"access_token": token, "token_type": "bearer", "username": data.username}
+    return {"access_token": token, "token_type": "bearer", "username": data.username, "preferred_language": "en"}
 
 
 @router.post("/login")

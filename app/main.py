@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.database import connect_db, close_db
-from app.routers import auth, questions, answers, users
+from app.routers import auth, questions, answers, users, language
 
 app = FastAPI(title="RewardQA")
 
@@ -17,6 +17,7 @@ app.include_router(auth.router)
 app.include_router(questions.router)
 app.include_router(answers.router)
 app.include_router(users.router)
+app.include_router(language.router)
 
 
 @app.on_event("startup")

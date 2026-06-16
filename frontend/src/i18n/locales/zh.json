@@ -1,0 +1,134 @@
+{
+  "nav": {
+    "brand": "RewardQA",
+    "questions": "问题",
+    "ask": "提问",
+    "transfer": "转移",
+    "profile": "个人资料",
+    "logout": "退出登录",
+    "points": "{{count}} 分"
+  },
+  "auth": {
+    "login": {
+      "title": "欢迎回来",
+      "email": "电子邮件",
+      "password": "密码",
+      "submit": "登录",
+      "submitting": "登录中...",
+      "noAccount": "没有账户？",
+      "register": "注册",
+      "error": "登录失败"
+    },
+    "register": {
+      "title": "创建账户",
+      "username": "用户名",
+      "email": "电子邮件",
+      "password": "密码",
+      "mobile": "手机号码",
+      "mobilePlaceholder": "例如 +919876543210",
+      "submit": "注册",
+      "submitting": "创建中...",
+      "hasAccount": "已有账户？",
+      "login": "登录",
+      "error": "注册失败"
+    }
+  },
+  "dashboard": {
+    "title": "所有问题",
+    "askButton": "+ 提问",
+    "questionCount": "{{count}} 个问题",
+    "loading": "加载中...",
+    "askedBy": "提问者",
+    "noQuestions": "暂无问题，成为第一个提问者吧！"
+  },
+  "askQuestion": {
+    "title": "提出问题",
+    "titleLabel": "标题",
+    "titlePlaceholder": "你的问题是什么？",
+    "bodyLabel": "内容",
+    "bodyPlaceholder": "详细描述你的问题...",
+    "tagsLabel": "标签（用逗号分隔）",
+    "tagsPlaceholder": "例如 javascript, react, python",
+    "submit": "发布问题",
+    "submitting": "发布中...",
+    "error": "发布问题失败"
+  },
+  "questionDetail": {
+    "loading": "加载中...",
+    "askedBy": "提问者",
+    "topAnswer": "⭐ 最佳答案",
+    "yourAnswer": "你的回答",
+    "answerPlaceholder": "在此输入你的回答...",
+    "submitAnswer": "发布回答（+5分）",
+    "submittingAnswer": "发布中...",
+    "deleteAnswer": "删除",
+    "deleteConfirm": "删除此回答？将扣除积分。",
+    "pointsHint": "回答得+5分 · 获得5个赞得+5奖励",
+    "error": "发布回答失败",
+    "answersCount_one": "{{count}} 个回答",
+    "answersCount_other": "{{count}} 个回答"
+  },
+  "profile": {
+    "loading": "加载中...",
+    "notFound": "未找到用户",
+    "totalPoints": "总积分",
+    "rewardPoints": "⭐ 奖励积分",
+    "pointsRule1": "每次回答+5分 · 5个赞+5奖励",
+    "pointsRule2": "每个踩-1分 · 删除回答失去积分",
+    "transferButton": "转移积分",
+    "transferLocked": "🔒 需要超过10分才能转移。继续回答问题赚取更多！",
+    "canTransfer": "该用户可以转移积分（超过10分）"
+  },
+  "transfer": {
+    "title": "转移积分",
+    "balanceLabel": "你的余额",
+    "pointsLabel": "⭐ 积分",
+    "notEnough": "需要超过10分才能转移。回答问题赚取更多！",
+    "searchTitle": "搜索接收者",
+    "searchPlaceholder": "按用户名搜索...",
+    "searchButton": "搜索",
+    "transferTo": "转移给",
+    "amountLabel": "数量（你有 {{count}} 分）",
+    "amountPlaceholder": "最多 {{max}} 分",
+    "keepNote": "转移后至少保留10分。",
+    "submitTransfer": "转移 {{count}} 分",
+    "submitting": "转移中...",
+    "success": "成功将 {{amount}} 分转移给 {{username}}！",
+    "lockedTitle": "超过10分时解锁转移功能。",
+    "earnMore": "回答问题赚取积分！",
+    "noRecipient": "请先选择接收者",
+    "needMorePoints": "需要超过10分才能转移",
+    "searchFailed": "搜索失败",
+    "failed": "转移失败"
+  },
+  "language": {
+    "switcherLabel": "语言",
+    "otp": {
+      "title": "切换语言需要验证",
+      "descriptionEmail": "切换到{{language}}将向你的注册邮箱发送OTP。",
+      "descriptionMobile": "切换到{{language}}将向你的注册手机号发送OTP。",
+      "sendOtp": "发送OTP",
+      "sending": "发送中...",
+      "otpLabel": "输入OTP",
+      "otpPlaceholder": "6位数字验证码",
+      "verify": "验证并切换",
+      "verifying": "验证中...",
+      "cancel": "取消",
+      "successMessage": "语言已切换为{{language}}！",
+      "errorSend": "发送OTP失败，请重试。",
+      "errorVerify": "OTP无效或已过期。",
+      "devMode": "开发模式OTP: {{code}}",
+      "expiry": "OTP将在5分钟后过期",
+      "resend": "重新发送OTP",
+      "alreadySelected": "已选择"
+    },
+    "names": {
+      "en": "English",
+      "es": "Español",
+      "hi": "हिन्दी",
+      "pt": "Português",
+      "zh": "中文",
+      "fr": "Français"
+    }
+  }
+}

@@ -5,6 +5,7 @@ class UserRegister(BaseModel):
     username: str
     email: EmailStr
     password: str
+    mobile_number: str
 
 class UserLogin(BaseModel):
     email: EmailStr
@@ -15,6 +16,8 @@ class UserOut(BaseModel):
     username: str
     email: str
     points: int = 0
+    mobile_number: Optional[str] = None
+    preferred_language: str = "en"
 
 class PointTransfer(BaseModel):
     to_username: str

@@ -1,0 +1,134 @@
+{
+  "nav": {
+    "brand": "RewardQA",
+    "questions": "प्रश्न",
+    "ask": "पूछें",
+    "transfer": "ट्रांसफर",
+    "profile": "प्रोफ़ाइल",
+    "logout": "लॉग आउट",
+    "points": "{{count}} अंक"
+  },
+  "auth": {
+    "login": {
+      "title": "वापस स्वागत है",
+      "email": "ईमेल",
+      "password": "पासवर्ड",
+      "submit": "लॉग इन",
+      "submitting": "लॉग इन हो रहा है...",
+      "noAccount": "खाता नहीं है?",
+      "register": "पंजीकरण करें",
+      "error": "लॉगिन विफल"
+    },
+    "register": {
+      "title": "खाता बनाएं",
+      "username": "उपयोगकर्ता नाम",
+      "email": "ईमेल",
+      "password": "पासवर्ड",
+      "mobile": "मोबाइल नंबर",
+      "mobilePlaceholder": "जैसे +919876543210",
+      "submit": "पंजीकरण करें",
+      "submitting": "बनाया जा रहा है...",
+      "hasAccount": "पहले से खाता है?",
+      "login": "लॉग इन",
+      "error": "पंजीकरण विफल"
+    }
+  },
+  "dashboard": {
+    "title": "सभी प्रश्न",
+    "askButton": "+ प्रश्न पूछें",
+    "questionCount": "{{count}} प्रश्न",
+    "loading": "लोड हो रहा है...",
+    "askedBy": "द्वारा पूछा गया",
+    "noQuestions": "अभी तक कोई प्रश्न नहीं। पहले पूछने वाले बनें!"
+  },
+  "askQuestion": {
+    "title": "प्रश्न पूछें",
+    "titleLabel": "शीर्षक",
+    "titlePlaceholder": "आपका प्रश्न क्या है?",
+    "bodyLabel": "विवरण",
+    "bodyPlaceholder": "अपने प्रश्न का विस्तार से वर्णन करें...",
+    "tagsLabel": "टैग (कॉमा से अलग करें)",
+    "tagsPlaceholder": "जैसे javascript, react, python",
+    "submit": "प्रश्न पोस्ट करें",
+    "submitting": "पोस्ट हो रहा है...",
+    "error": "प्रश्न पोस्ट करने में विफल"
+  },
+  "questionDetail": {
+    "loading": "लोड हो रहा है...",
+    "askedBy": "द्वारा पूछा गया",
+    "topAnswer": "⭐ शीर्ष उत्तर",
+    "yourAnswer": "आपका उत्तर",
+    "answerPlaceholder": "यहाँ अपना उत्तर लिखें...",
+    "submitAnswer": "उत्तर पोस्ट करें (+5 अंक)",
+    "submittingAnswer": "पोस्ट हो रहा है...",
+    "deleteAnswer": "हटाएं",
+    "deleteConfirm": "यह उत्तर हटाएं? अंक काटे जाएंगे।",
+    "pointsHint": "उत्तर देने पर +5 अंक · 5 वोट मिलने पर +5 बोनस",
+    "error": "उत्तर पोस्ट करने में विफल",
+    "answersCount_one": "{{count}} उत्तर",
+    "answersCount_other": "{{count}} उत्तर"
+  },
+  "profile": {
+    "loading": "लोड हो रहा है...",
+    "notFound": "उपयोगकर्ता नहीं मिला",
+    "totalPoints": "कुल अंक",
+    "rewardPoints": "⭐ पुरस्कार अंक",
+    "pointsRule1": "प्रत्येक उत्तर के लिए +5 अंक · 5 वोट पर +5 बोनस",
+    "pointsRule2": "प्रत्येक डाउनवोट पर -1 अंक · उत्तर हटाने पर अंक खो जाते हैं",
+    "transferButton": "अंक ट्रांसफर करें",
+    "transferLocked": "🔒 ट्रांसफर करने के लिए 10 से अधिक अंक चाहिए। जवाब देते रहें!",
+    "canTransfer": "यह उपयोगकर्ता अंक ट्रांसफर कर सकता है (>10 अंक हैं)"
+  },
+  "transfer": {
+    "title": "अंक ट्रांसफर",
+    "balanceLabel": "आपका बैलेंस",
+    "pointsLabel": "⭐ अंक",
+    "notEnough": "ट्रांसफर करने के लिए 10 से अधिक अंक चाहिए। प्रश्नों का उत्तर देकर और अंक कमाएं!",
+    "searchTitle": "प्राप्तकर्ता खोजें",
+    "searchPlaceholder": "उपयोगकर्ता नाम से खोजें...",
+    "searchButton": "खोजें",
+    "transferTo": "ट्रांसफर करें को",
+    "amountLabel": "राशि (आपके पास {{count}} अंक हैं)",
+    "amountPlaceholder": "अधिकतम {{max}} अंक",
+    "keepNote": "ट्रांसफर के बाद कम से कम 10 अंक रखने होंगे।",
+    "submitTransfer": "{{count}} अंक ट्रांसफर करें",
+    "submitting": "ट्रांसफर हो रहा है...",
+    "success": "{{username}} को {{amount}} अंक सफलतापूर्वक ट्रांसफर किए!",
+    "lockedTitle": "10 से अधिक अंक होने पर ट्रांसफर सुविधा अनलॉक होती है।",
+    "earnMore": "अंक कमाने के लिए प्रश्नों का उत्तर दें!",
+    "noRecipient": "पहले प्राप्तकर्ता चुनें",
+    "needMorePoints": "ट्रांसफर के लिए 10 से अधिक अंक चाहिए",
+    "searchFailed": "खोज विफल",
+    "failed": "ट्रांसफर विफल"
+  },
+  "language": {
+    "switcherLabel": "भाषा",
+    "otp": {
+      "title": "भाषा बदलने के लिए सत्यापन करें",
+      "descriptionEmail": "{{language}} पर स्विच करने के लिए आपके पंजीकृत ईमेल पर OTP भेजा जाएगा।",
+      "descriptionMobile": "{{language}} पर स्विच करने के लिए आपके पंजीकृत मोबाइल नंबर पर OTP भेजा जाएगा।",
+      "sendOtp": "OTP भेजें",
+      "sending": "भेजा जा रहा है...",
+      "otpLabel": "OTP दर्ज करें",
+      "otpPlaceholder": "6 अंकों का कोड",
+      "verify": "सत्यापित करें और बदलें",
+      "verifying": "सत्यापित हो रहा है...",
+      "cancel": "रद्द करें",
+      "successMessage": "भाषा {{language}} में बदल दी गई!",
+      "errorSend": "OTP भेजने में विफल। कृपया पुनः प्रयास करें।",
+      "errorVerify": "अमान्य या समाप्त OTP।",
+      "devMode": "Dev OTP: {{code}}",
+      "expiry": "OTP 5 मिनट में समाप्त होता है",
+      "resend": "OTP फिर से भेजें",
+      "alreadySelected": "पहले से चुना हुआ"
+    },
+    "names": {
+      "en": "English",
+      "es": "Español",
+      "hi": "हिन्दी",
+      "pt": "Português",
+      "zh": "中文",
+      "fr": "Français"
+    }
+  }
+}

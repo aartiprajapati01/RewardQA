@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 import api from '../api'
 import VoteButtons from '../components/VoteButtons'
 
 export default function QuestionDetail() {
   const { id } = useParams()
+  const { t } = useTranslation()
   const [question, setQuestion] = useState(null)
   const [answers, setAnswers] = useState([])
   const [body, setBody] = useState('')
@@ -31,14 +33,14 @@ export default function QuestionDetail() {
       setBody('')
       if (question) setQuestion(prev => ({...prev, answer_count: prev.answer_count + 1}))
     } catch (e) {
-      setError(e.response?.data?.detail || 'Failed to post answer')
+      setError(e.response?.data?.detail || t('questionDetail.error'))
     } finally {
       setLoading(false)
     }
   }
 
   async function deleteAnswer(answerId) {
-    if (!window.confirm('Delete this answer? Points will be deducted.')) return
+    if (!window.confirm(t('questionDetail.deleteConfirm'))) return
     try {
       await api.delete(`/answers/${answerId}`)
       setAnswers(prev => prev.filter(a => a.id !== answerId))
@@ -51,19 +53,18 @@ export default function QuestionDetail() {
     setAnswers(prev => prev.map(a => a.id === updated.id ? updated : a))
   }
 
-  if (!question) return <div className="container" style={{paddingTop:24}}>Loading...</div>
+  if (!question) return <div className="container" style={{paddingTop:24}}>{t('questionDetail.loading')}</div>
 
   return (
     <div className="container" style={{paddingTop:24}}>
-      {/* Question */}
       <div className="card">
         <h1 style={{fontSize:'1.4rem', fontWeight:700}}>{question.title}</h1>
         <p style={{marginTop:12, lineHeight:1.7, color:'#333'}}>{question.body}</p>
         <div style={{marginTop:10}}>
-          {question.tags.map(t => <span key={t} className="tag">{t}</span>)}
+          {question.tags.map(tag => <span key={tag} className="tag">{tag}</span>)}
         </div>
         <div className="meta" style={{marginTop:10}}>
-          Asked by{' '}
+          {t('questionDetail.askedBy')}{' '}
           <Link to={`/profile/${question.author_username}`} style={{color:'#f5a623', fontWeight:600}}>
             {question.author_username}
           </Link>
@@ -71,15 +72,16 @@ export default function QuestionDetail() {
         </div>
       </div>
 
-      {/* Answers */}
       <h2 style={{fontSize:'1.1rem', fontWeight:700, margin:'20px 0 12px'}}>
-        {answers.length} Answer{answers.length !== 1 ? 's' : ''}
+        {t(answers.length === 1 ? 'questionDetail.answersCount_one' : 'questionDetail.answersCount_other', { count: answers.length })}
       </h2>
 
       {answers.map(a => (
         <div key={a.id} className="card">
           {a.bonus_awarded && (
-            <div style={{color:'#f5a623', fontWeight:700, fontSize:'0.9rem', marginBottom:8}}>⭐ Top Answer</div>
+            <div style={{color:'#f5a623', fontWeight:700, fontSize:'0.9rem', marginBottom:8}}>
+              {t('questionDetail.topAnswer')}
+            </div>
           )}
           <p style={{lineHeight:1.7, marginBottom:12}}>{a.body}</p>
           <div style={{display:'flex', justifyContent:'space-between', alignItems:'center', flexWrap:'wrap', gap:8}}>
@@ -91,22 +93,23 @@ export default function QuestionDetail() {
               {' · '}{new Date(a.created_at).toLocaleDateString()}
             </div>
             {a.author_username === myUsername && (
-              <button className="btn btn-danger btn-sm" onClick={() => deleteAnswer(a.id)}>Delete</button>
+              <button className="btn btn-danger btn-sm" onClick={() => deleteAnswer(a.id)}>
+                {t('questionDetail.deleteAnswer')}
+              </button>
             )}
           </div>
         </div>
       ))}
 
-      {/* Post answer */}
       <div className="card" style={{marginTop:8}}>
-        <div className="section-title">Your Answer</div>
+        <div className="section-title">{t('questionDetail.yourAnswer')}</div>
         <div style={{marginBottom:8, fontSize:'0.85rem', color:'#27ae60', fontWeight:600}}>
-          +5 points for answering · +5 bonus for 5 upvotes
+          {t('questionDetail.pointsHint')}
         </div>
         <form onSubmit={postAnswer}>
           <div className="form-group">
             <textarea
-              placeholder="Write your answer here..."
+              placeholder={t('questionDetail.answerPlaceholder')}
               value={body}
               onChange={e => setBody(e.target.value)}
               required
@@ -114,7 +117,7 @@ export default function QuestionDetail() {
           </div>
           {error && <p className="error-msg">{error}</p>}
           <button type="submit" className="btn btn-accent" disabled={loading}>
-            {loading ? 'Posting...' : 'Post Answer (+5 pts)'}
+            {loading ? t('questionDetail.submittingAnswer') : t('questionDetail.submitAnswer')}
           </button>
         </form>
       </div>

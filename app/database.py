@@ -10,6 +10,8 @@ async def connect_db():
     db = client[settings.DATABASE_NAME]
     await db["users"].create_index("username", unique=True)
     await db["users"].create_index("email", unique=True)
+    await db["otps"].create_index("expires_at", expireAfterSeconds=0)
+    await db["otps"].create_index("user_id")
 
 async def close_db():
     global client

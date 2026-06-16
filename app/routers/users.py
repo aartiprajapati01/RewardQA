@@ -9,11 +9,18 @@ router = APIRouter(prefix="/api/users", tags=["users"])
 
 
 def serialize_user(u):
+    mobile = u.get("mobile_number", "")
+    if mobile and len(mobile) > 5:
+        masked = mobile[:3] + "*" * (len(mobile) - 5) + mobile[-2:]
+    else:
+        masked = mobile
     return {
         "id": str(u["_id"]),
         "username": u["username"],
         "email": u.get("email", ""),
         "points": u.get("points", 0),
+        "mobile_number": masked,
+        "preferred_language": u.get("preferred_language", "en"),
     }
 
 
